@@ -4,6 +4,39 @@
   "homepage": "https://ui.layishsieger.com",
   "items": [
     {
+      "name": "app-shell",
+      "type": "registry:block",
+      "title": "App shell",
+      "description": "An agent-operable household shell on the UI SDK: band, voice chip, panels, cards, sheet, and toast.",
+      "dependencies": [
+        "@ui-sdk/react@0.1.0-beta.24",
+        "@ui-sdk/core@0.1.0-beta.24",
+        "lucide-react"
+      ],
+      "files": [
+        {
+          "path": "registry/new-york/blocks/app-shell/app-shell.tsx",
+          "type": "registry:block",
+          "target": "components/app-shell/app-shell.tsx"
+        },
+        {
+          "path": "registry/new-york/blocks/app-shell/agent.ts",
+          "type": "registry:lib",
+          "target": "components/app-shell/agent.ts"
+        },
+        {
+          "path": "registry/new-york/blocks/app-shell/shell-card.tsx",
+          "type": "registry:component",
+          "target": "components/app-shell/shell-card.tsx"
+        },
+        {
+          "path": "registry/new-york/blocks/app-shell/voice-chip.tsx",
+          "type": "registry:component",
+          "target": "components/app-shell/voice-chip.tsx"
+        }
+      ]
+    },
+    {
       "name": "ask",
       "type": "registry:block",
       "title": "Ask",

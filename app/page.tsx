@@ -21,6 +21,13 @@ export default function Home() {
         <div className="flex flex-wrap items-center gap-2">
           <Button
             nativeButton={false}
+            render={<Link href="/docs/components/app-shell" />}
+          >
+            View App shell
+          </Button>
+          <Button
+            variant="outline"
+            nativeButton={false}
             render={<Link href="/docs/components/composer" />}
           >
             View Composer
