@@ -13,6 +13,7 @@ npx shadcn@latest add layishsieger/registry/<name>
 Examples:
 
 ```bash
+npx shadcn@latest add layishsieger/registry/app-shell
 npx shadcn@latest add layishsieger/registry/composer
 npx shadcn@latest add layishsieger/registry/ask
 ```
@@ -31,6 +32,7 @@ Growing library — current blocks:
 
 | Block | Role |
 | --- | --- |
+| [`app-shell`](https://ui.layishsieger.com/docs/components/app-shell) | Agent-operable household shell (band, panels, cards) on the UI SDK |
 | [`composer`](https://ui.layishsieger.com/docs/components/composer) | Prompt shell (mode / mic / attach slots) for chat input |
 | [`ask`](https://ui.layishsieger.com/docs/components/ask) | Questionnaire wrap with HITL-shaped results for tool calls |
 

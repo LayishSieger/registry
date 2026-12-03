@@ -17,6 +17,10 @@ export const docsNav: DocsNavSection[] = [
     title: "Components",
     items: [
       {
+        title: "App shell",
+        href: "/docs/components/app-shell",
+      },
+      {
         title: "Ask",
         href: "/docs/components/ask",
       },
@@ -28,7 +32,9 @@ export const docsNav: DocsNavSection[] = [
   },
 ]
 
-export const docsPages: DocsNavItem[] = docsNav.flatMap((section) => section.items)
+export const docsPages: DocsNavItem[] = docsNav.flatMap(
+  (section) => section.items
+)
 
 export function getDocsAdjacent(pathname: string): {
   previous?: DocsNavItem

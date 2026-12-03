@@ -3,7 +3,7 @@ export const CANONICAL_SITE_URL = "https://ui.layishsieger.com"
 export const siteConfig = {
   name: "Layish",
   description:
-    "A shadcn registry of composed blocks for AI agents, bots, and chat workflows (Composer, Ask).",
+    "A shadcn registry of composed blocks for AI agents, bots, and chat workflows (App shell, Composer, Ask).",
   links: {
     github: "https://github.com/layishsieger/registry",
     shadcn: "https://ui.shadcn.com",
